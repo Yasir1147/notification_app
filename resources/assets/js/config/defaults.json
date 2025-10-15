@@ -1,0 +1,21 @@
+{
+
+   "popupBackgroundColorValue" : {"hex": " #393932"},
+   "msgBoxValue":"Someone from [CITY], [COUNTRY] recently purchased [TITLE-WITH-LINK] [TIME-AGO]",
+   "cityNameVal":"",
+   "productNameValue":"",
+   "provienceValue":"",
+   "productUrl":"",
+   "selesPopupdata":"",
+   "imageUrl":"",
+   "timeAgo":"",
+   "customizePopupBackgroundColorValue":true,
+   "customizeTextColorValue" : true,
+   "customizelinkTextColorValue":true,
+   "customizetimeStampColorValue":true,
+   "textColorValue" : {"hex": "#fff"},
+   "linkTextColorValue" : {"hex":"#F50000"},
+   "timeStampColorValue" : {"hex":"#fff"},
+   "message" : ""
+
+}

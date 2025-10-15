@@ -1,0 +1,21 @@
+{
+    
+  "popupName":"Popup Name",
+  "popupBackgroundColorPopOpen": false,
+  "textColorPopup": false,
+  "linkTextColorPopOpen": false,
+  "popupBackgroundColorLabel": "Popup Background Color",
+  "productName":"Product name",
+  "cityName":"City Name",
+  "pro_state":"Province/State",    
+  "countryName":"Country Name",  
+  "productPageUrl":"Product Page URL",  
+  "imageUrl":"Image Url", 
+  "msgArea":"Message", 
+  "textColorPopupLabel": "Text Color",
+  "linkTextColorLabel": "Link Text Color",
+  "timeStampColorPopOpen": false,
+  "timeStampColorLabel": "Button Background Color",
+  "popupPositionLabel": " Position",
+  "snackbar": false
+}

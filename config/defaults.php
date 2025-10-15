@@ -1,0 +1,65 @@
+<?php
+/**
+ * Created by PhpStorm.
+ * User: Bilal
+ * Date: 7/24/2018
+ * Time: 10:22 AM
+ */
+return [
+    'details' => [
+        'stickyBarNameValue'=>'',
+        'stickyButtonEnableValue' => false,
+        'buyButtonValue' => 'Sticky',
+        'buttonAnimationValue' => 'big-small',
+        'soldOutButtonValue' => '',
+        'AddedToCartValue' => '',
+        'checkOutDirectValue' => false,
+        'hideStickyButtonValue' => false,
+        'customizeStickyButtonColorValue' => true,
+        'barTextColorValue' => ['hex'=>'#FFFFFF'],
+        'buttonTextColorValue' => ['hex'=> '#FFFFFF'],
+        'barBackgroundColorValue' => ['hex'=> ' #82C42E'],
+        'buttonBackgroundColorValue' => ['hex'=> '#548E0B'],
+        'priceColorValue' => ['hex'=> '#FFFFFF'],
+        'comparePriceColorValue' => ['hex'=> '#FFFFFF'],
+        'variantColorValue' => ['hex'=> '#FFFFFF'],
+        'variantTextColorValue' => ['hex'=> '#FFFFFF'],
+        'variantBackColorValue' => ['hex'=> '#5F9C11'],
+        'variantBorderValue' => 0,
+        'variantBorderRadiusValue' => 0,
+        'variantLabelValue' => true,
+        'desktopEnableValue'=> true,
+        'showVariantsValue' => true,
+        'showQuantityValue' => true,
+        'showComparePriceValue' => true,
+        'showPaymentOptionsValue' => false,
+        'verticalPositionValue' => 0,
+        'leftPaddingValue' => 15,
+        'rightPaddingValue' => 15,
+        'barVisibilityValue' => 'Always Visible',
+        'barPositionValue' => 'Top',
+        'revealBarAtValue' => 0,
+        'opacityValue' => 1,
+        'positionOffsetValue' => 0,
+        'zIndexValue' => 1,
+        'mobileEnableValue' => true,
+        'showMobileComparePriceValue' => false,
+        'showMobileQuantityValue' => true,
+        'barMobilePositionValue' => '',
+        'barMobileVisibilityValue' => '',
+        'leftMobilePaddingValue' => 0,
+        'revealMobileBarAtValue' => 0,
+        'opacityMobileValue' => 1,
+        'barMobileLayoutValue' => ['Minimal - Button Only'],
+        'positionMobileOffsetValue' => 10,
+        'zIndexMobileValue' => 0,
+        'facebookSharingValue' => false,
+        'twitterSharingValue' => false,
+        'googlePlusSharingValue' => false,
+        'linkedinSharingValue' => false,
+        'pinterestSharingValue' => false,
+        'mediaTumblrSharingValue' => false,
+        'whatsappSharingValue' => false,
+        'message' => ''
+    ]
+];
